@@ -1,5 +1,20 @@
-@import "global.css";
-@import "components.css";
-@import "global.header.partial.css";
-@import "index.products.partial.css";
-@import "global.footer.partial.css";
+.bg-body-tertiary {
+    background-color: red !important;
+}
+
+/* Override Bootstrap carousel arrows with custom rocket icons */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("../img/rocket-takeoff-fill.svg");
+    filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 1px rgba(255, 255, 255, 0.8));
+}
+
+.carousel-control-prev-icon {
+    transform: scaleX(-1);
+}
+
